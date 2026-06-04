@@ -167,8 +167,8 @@ export default function Home() {
               Earn weekly salaries, 5% direct income, and multi-level earnage — all from one platform.
             </p>
             <div className="heroCta">
-              <a href="/register" className="btnCta">Start Earning Today →</a>
-              <a href="/login" className="btnOutline">Login</a>
+              <a href="/voltrixa/register" className="btnCta">Start Earning Today →</a>
+              <a href="/voltrixa/login" className="btnOutline">Login</a>
             </div>
             <div className="heroStats">
               <div className="stat"><div className="statNum">5<span>+</span></div><div className="statLbl">Commission Levels</div></div>

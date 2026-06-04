@@ -45,7 +45,7 @@ export default function Sidebar({ user, isOpen, onClose }) {
           <Image src="/voltrixa/logo.png" alt="Logo" width={36} height={36} />
         </div>
         <span className="sidebar__logo-text">
-          Volt<span className="sidebar__logo-accent">rixa</span>
+          Array<span className="sidebar__logo-accent">Blocks</span>
         </span>
       </Link>
 
