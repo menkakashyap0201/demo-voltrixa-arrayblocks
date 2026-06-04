@@ -1,0 +1,161 @@
+/* =========================
+   HISTORY WRAPPER
+========================= */
+
+.wrapper {
+    margin-top: 50px;
+    color: white;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wrapper h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+/* =========================
+   CARD (PREMIUM GLASS STYLE)
+========================= */
+
+.card {
+    padding: 18px;
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* glow effect */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.12), transparent 60%);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 212, 255, 0.5);
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.amount {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+.status {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   ROWS
+========================= */
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 12px;
+    color: #94a3b8;
+
+    margin-top: 8px;
+    word-break: break-all;
+}
+
+/* =========================
+   ROI STYLE
+========================= */
+
+.roi {
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #00d4ff;
+}
+
+/* =========================
+   LOADER
+========================= */
+
+.loader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* spin animation */
+.spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================
+   RESPONSIVE FIX
+========================= */
+
+@media (max-width: 480px) {
+    .card {
+        padding: 16px;
+    }
+
+    .wrapper h2 {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,14 @@
+RewriteEngine On
+
+RewriteBase /voltrixa/
+
+# Serve existing files
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Next.js static export routes
+RewriteRule ^([^/]+)/?$ $1/index.html [L]
+
+# Homepage
+DirectoryIndex index.html
