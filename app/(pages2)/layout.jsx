@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { FiMenu, FiX } from "react-icons/fi";
-import Script from "next/script";
+// import Script from "next/script";
 import Sidebar from "../components/Sidebar";
 import "./Layout.css";
 
@@ -31,7 +31,7 @@ export default function PagesLayout({ children }) {
     <div className="layout">
 
       {/* ✅ Tawk.to Live Chat Script */}
-      <Script id="tawk-to" strategy="afterInteractive">
+      {/* <Script id="tawk-to" strategy="afterInteractive">
         {`
           var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
           (function(){
@@ -44,7 +44,7 @@ export default function PagesLayout({ children }) {
             s0.parentNode.insertBefore(s1,s0);
           })();
         `}
-      </Script>
+      </Script> */}
 
       {/* Overlay */}
       {sidebarOpen && (
